@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="toc" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <rect id="top-band" data-pptx-role="decoration" x="0" y="0" width="1280" height="18" fill="#202322"/>
+  <g id="agenda-title" data-pptx-bounds="64 66 1060 110" font-family="SimHei, Arial" fill="#202322">
+    <text x="64" y="112" font-size="44" font-weight="bold">从真实需求，到完整任务闭环</text>
+    <text x="64" y="156" font-size="20" font-family="Microsoft YaHei, Arial" fill="#6D736F">先回答为什么做，再证明如何做与为什么有竞争力</text>
+  </g>
+  <g id="agenda-track" data-pptx-bounds="64 220 1152 320" fill="#202322">
+    <line x1="118" y1="342" x2="1162" y2="342" stroke="#C9CCC8" stroke-width="4"/>
+    <circle cx="130" cy="342" r="42" fill="#C9DE7A"/>
+    <circle cx="385" cy="342" r="42" fill="#202322"/>
+    <circle cx="640" cy="342" r="42" fill="#B8AFD9"/>
+    <circle cx="895" cy="342" r="42" fill="#202322"/>
+    <circle cx="1150" cy="342" r="42" fill="#C9DE7A"/>
+    <text x="130" y="352" text-anchor="middle" font-size="24" font-weight="bold">01</text>
+    <text x="385" y="352" text-anchor="middle" font-size="24" font-weight="bold" fill="#FFFFFF">02</text>
+    <text x="640" y="352" text-anchor="middle" font-size="24" font-weight="bold">03</text>
+    <text x="895" y="352" text-anchor="middle" font-size="24" font-weight="bold" fill="#FFFFFF">04</text>
+    <text x="1150" y="352" text-anchor="middle" font-size="24" font-weight="bold">05</text>
+    <text x="130" y="424" text-anchor="middle" font-size="24" font-weight="bold">需求洞察</text>
+    <text x="385" y="424" text-anchor="middle" font-size="24" font-weight="bold">核心体验</text>
+    <text x="640" y="424" text-anchor="middle" font-size="24" font-weight="bold">场景设计</text>
+    <text x="895" y="424" text-anchor="middle" font-size="24" font-weight="bold">竞争优势</text>
+    <text x="1150" y="424" text-anchor="middle" font-size="24" font-weight="bold">技术实现</text>
+    <text x="130" y="468" text-anchor="middle" font-size="18" fill="#6D736F">问题从哪里来</text>
+    <text x="385" y="468" text-anchor="middle" font-size="18" fill="#6D736F">产品如何回答</text>
+    <text x="640" y="468" text-anchor="middle" font-size="18" fill="#6D736F">大学生活验证</text>
+    <text x="895" y="468" text-anchor="middle" font-size="18" fill="#6D736F">差异在哪里</text>
+    <text x="1150" y="468" text-anchor="middle" font-size="18" fill="#6D736F">为什么能实现</text>
+  </g>
+  <g id="agenda-footer" data-pptx-role="footer" data-pptx-bounds="64 650 1152 30">
+    <text x="64" y="674" font-size="14" fill="#6D736F">SNAPTASK · 智能终端课程答辩</text>
+    <text x="1216" y="674" text-anchor="end" font-size="14" fill="#6D736F">02</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322">
+    <text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#9A9E9B">需求洞察</text><text x="390" y="36" font-weight="bold">核心体验</text><text x="530" y="36" fill="#9A9E9B">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" fill="#9A9E9B">技术实现</text><rect x="388" y="42" width="68" height="4" fill="#C9DE7A"/>
+  </g>
+  <g id="title" data-pptx-bounds="64 66 1152 80" font-family="SimHei, Arial" fill="#202322"><text x="64" y="112" font-size="44" font-weight="bold">排程不是排序，而是计算“什么时候做得完”</text></g>
+  <g id="schedule-reflow" data-pptx-bounds="64 170 1152 390" fill="#202322">
+    <g id="schedule-reflow-chartArea">
+      <rect x="64" y="170" width="520" height="390" fill="#FFFFFF" stroke="#C9CCC8" stroke-width="2"/>
+      <rect x="664" y="170" width="552" height="390" fill="#FFFFFF" stroke="#C9CCC8" stroke-width="2"/>
+      <text x="96" y="210" font-size="22" font-weight="bold">加入新任务前</text>
+      <text x="696" y="210" font-size="22" font-weight="bold">加入高优先级任务后</text>
+      <text x="510" y="210" text-anchor="end" font-size="15" fill="#6D736F">示意日程</text>
+      <text x="1144" y="210" text-anchor="end" font-size="15" fill="#6D736F">自动重排结果</text>
+      <line x1="120" y1="510" x2="550" y2="510" stroke="#6D736F" stroke-width="2"/>
+      <line x1="720" y1="510" x2="1150" y2="510" stroke="#6D736F" stroke-width="2"/>
+      <line x1="120" y1="240" x2="120" y2="510" stroke="#C9CCC8" stroke-width="2"/>
+      <line x1="720" y1="240" x2="720" y2="510" stroke="#C9CCC8" stroke-width="2"/>
+      <!-- chart-plot-area: object=schedule-reflow | 120,240,1150,510 -->
+      <rect x="120" y="270" width="143" height="48" rx="12" fill="#B8AFD9"/><text x="191" y="301" text-anchor="middle" font-size="18" font-weight="bold">课程报告</text>
+      <rect x="311" y="350" width="96" height="48" rx="12" fill="#202322"/><text x="359" y="381" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">实验课</text>
+      <rect x="454" y="430" width="96" height="48" rx="12" fill="#E9E9E6"/><text x="502" y="461" text-anchor="middle" font-size="18">复习计划</text>
+      <rect x="720" y="270" width="48" height="48" rx="12" fill="#C9DE7A"/><text x="744" y="301" text-anchor="middle" font-size="15" font-weight="bold">申报</text>
+      <rect x="768" y="270" width="96" height="48" rx="12" fill="#B8AFD9"/><text x="816" y="301" text-anchor="middle" font-size="18" font-weight="bold">课程报告</text>
+      <rect x="911" y="350" width="96" height="48" rx="12" fill="#202322"/><text x="959" y="381" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">实验课</text>
+      <rect x="1054" y="430" width="96" height="48" rx="12" fill="#E9E9E6"/><text x="1102" y="461" text-anchor="middle" font-size="18">复习计划</text>
+      <text x="120" y="538" text-anchor="middle" font-size="14" fill="#6D736F">09</text><text x="263" y="538" text-anchor="middle" font-size="14" fill="#6D736F">12</text><text x="407" y="538" text-anchor="middle" font-size="14" fill="#6D736F">15</text><text x="550" y="538" text-anchor="middle" font-size="14" fill="#6D736F">18</text>
+      <text x="720" y="538" text-anchor="middle" font-size="14" fill="#6D736F">09</text><text x="863" y="538" text-anchor="middle" font-size="14" fill="#6D736F">12</text><text x="1007" y="538" text-anchor="middle" font-size="14" fill="#6D736F">15</text><text x="1150" y="538" text-anchor="middle" font-size="14" fill="#6D736F">18</text>
+    </g>
+  </g>
+  <g id="schedule-rules" data-pptx-bounds="64 588 1152 54" fill="#202322">
+    <use data-icon="tabler-outline/refresh" x="64" y="588" width="42" height="42" fill="#202322" stroke-width="2"/>
+    <text x="126" y="618" font-size="20" font-weight="bold">固定时段保留</text><text x="328" y="618" font-size="20">· 用户优先级优先 · 参考截止时间、难度与时长 · 标记超期风险</text>
+  </g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 666 36 20"><text x="1216" y="682" text-anchor="end" font-size="14" fill="#6D736F">08</text></g>
+</svg>

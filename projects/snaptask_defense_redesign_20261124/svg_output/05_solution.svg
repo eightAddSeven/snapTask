@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#6D736F"/></marker></defs>
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322">
+    <text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#9A9E9B">需求洞察</text><text x="390" y="36" fill="#202322" font-weight="bold">核心体验</text>
+    <text x="530" y="36" fill="#9A9E9B">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" fill="#9A9E9B">技术实现</text>
+    <rect x="388" y="42" width="68" height="4" fill="#C9DE7A"/>
+  </g>
+  <g id="title" data-pptx-bounds="64 66 1152 80" font-family="SimHei, Arial" fill="#202322"><text x="64" y="112" font-size="44" font-weight="bold">SnapTask把“阅读通知”缩短为“一次确认”</text></g>
+  <g id="workflow" data-pptx-bounds="64 150 1152 126">
+    <line x1="146" y1="198" x2="1126" y2="198" stroke="#6D736F" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="146" cy="198" r="36" fill="#C9DE7A"/><use data-icon="tabler-outline/camera" x="126" y="178" width="40" height="40" fill="#202322" stroke-width="2"/>
+    <circle cx="342" cy="198" r="36" fill="#E9E9E6"/><use data-icon="tabler-outline/scan" x="322" y="178" width="40" height="40" fill="#202322" stroke-width="2"/>
+    <circle cx="538" cy="198" r="36" fill="#B8AFD9"/><use data-icon="tabler-outline/brain" x="518" y="178" width="40" height="40" fill="#202322" stroke-width="2"/>
+    <circle cx="734" cy="198" r="36" fill="#E9E9E6"/><use data-icon="tabler-outline/circle-check" x="714" y="178" width="40" height="40" fill="#202322" stroke-width="2"/>
+    <circle cx="930" cy="198" r="36" fill="#C9DE7A"/><use data-icon="tabler-outline/calendar" x="910" y="178" width="40" height="40" fill="#202322" stroke-width="2"/>
+    <circle cx="1126" cy="198" r="36" fill="#202322"/><use data-icon="tabler-outline/star" x="1106" y="178" width="40" height="40" fill="#C9DE7A" stroke-width="2"/>
+    <text x="146" y="262" text-anchor="middle" font-size="18" font-weight="bold">截图或文本</text><text x="342" y="262" text-anchor="middle" font-size="18" font-weight="bold">本地OCR</text>
+    <text x="538" y="262" text-anchor="middle" font-size="18" font-weight="bold">AI理解</text><text x="734" y="262" text-anchor="middle" font-size="18" font-weight="bold">用户确认</text>
+    <text x="930" y="262" text-anchor="middle" font-size="18" font-weight="bold">自动排程</text><text x="1126" y="262" text-anchor="middle" font-size="18" font-weight="bold">完成星图</text>
+  </g>
+  <g id="product-copy" data-pptx-bounds="64 320 520 292">
+    <text x="64" y="360" font-size="32" font-weight="bold" font-family="SimHei, Arial">用户不再从空白表单开始</text>
+    <text x="64" y="408" font-size="24">而是从AI已经整理好的任务开始确认</text>
+    <line x1="64" y1="446" x2="532" y2="446" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="64" y="492" font-size="22" font-weight="bold">首页</text><text x="150" y="492" font-size="20" fill="#6D736F">按优先级、截止时间和风险执行</text>
+    <text x="64" y="540" font-size="22" font-weight="bold">日历</text><text x="150" y="540" font-size="20" fill="#6D736F">按日期查看课程、作业和固定任务</text>
+    <rect x="64" y="574" width="420" height="48" fill="#202322"/>
+    <text x="88" y="606" font-size="18" font-weight="bold" fill="#FFFFFF">输入 → 理解 → 安排 → 完成 → 激励</text>
+  </g>
+  <g id="product-screens" data-pptx-bounds="650 298 566 340">
+    <rect x="650" y="298" width="566" height="340" fill="#E9E9E6"/>
+    <image href="../images/image2.png" x="704" y="312" width="150" height="310" preserveAspectRatio="xMidYMid meet"/>
+    <image href="../images/image3.png" x="942" y="312" width="143" height="310" preserveAspectRatio="xMidYMid meet"/>
+    <text x="779" y="620" text-anchor="middle" font-size="15" fill="#6D736F">首页</text>
+    <text x="1014" y="620" text-anchor="middle" font-size="15" fill="#6D736F">日历</text>
+    <line x1="888" y1="322" x2="888" y2="612" stroke="#C9CCC8" stroke-width="2"/>
+  </g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 666 36 20"><text x="1216" y="682" text-anchor="end" font-size="14" fill="#6D736F">05</text></g>
+</svg>

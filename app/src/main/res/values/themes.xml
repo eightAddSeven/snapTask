@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_dark</item>
+        <item name="android:windowBackground">@color/app_background</item>
+    </style>
+
+    <style name="Theme.MyApplication" parent="Base.Theme.MyApplication" />
+
+    <!-- Launcher-only theme; Android 12+ adds its splash attributes in values-v31. -->
+    <style name="Theme.MyApplication.Starting" parent="Theme.MyApplication" />
+
+    <style name="Theme.MyApplication.Inbox" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_dark</item>
+        <item name="colorSurface">@color/edit_dialog_surface</item>
+        <item name="android:windowBackground">@color/app_background</item>
+    </style>
+
+</resources>

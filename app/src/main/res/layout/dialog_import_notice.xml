@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_ai_import_panel"
+        android:elevation="18dp"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:background="@drawable/bg_liquid_glass_orb"
+                android:gravity="center"
+                android:text="AI"
+                android:textColor="@color/text_dark"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="智能提取待办"
+                    android:textColor="@color/text_dark"
+                    android:textSize="19sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:letterSpacing="0.08"
+                    android:text="OCR 识别 · AI 分析"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_review_pending_chip"
+                android:paddingHorizontal="11dp"
+                android:paddingVertical="6dp"
+                android:text="智能状态"
+                android:textColor="@color/white"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="图片先在设备本地完成 OCR。启用 AI 时，仅识别后的文字会通过安全代理发送分析，并在写入前交由你确认。"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/etNoticeContent"
+            android:layout_width="match_parent"
+            android:layout_height="148dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_ai_input_surface"
+            android:gravity="top|start"
+            android:hint="在此粘贴通知文字…"
+            android:lineSpacingExtra="4dp"
+            android:padding="16dp"
+            android:textColor="@color/text_dark"
+            android:textColorHint="#7D8080"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPasteClipboard"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:text="读取剪贴板"
+                android:textAllCaps="false"
+                android:textColor="@color/text_dark"
+                android:textSize="12sp"
+                app:backgroundTint="#AFFFFFFF"
+                app:cornerRadius="18dp"
+                app:elevation="0dp"
+                app:icon="@drawable/ic_note_line"
+                app:iconGravity="textStart"
+                app:iconSize="16dp"
+                app:iconTint="@color/text_dark"
+                app:strokeColor="#D9FFFFFF"
+                app:strokeWidth="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPickImageImport"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="选择截图"
+                android:textAllCaps="false"
+                android:textColor="@color/text_dark"
+                android:textSize="12sp"
+                app:backgroundTint="#AFFFFFFF"
+                app:cornerRadius="18dp"
+                app:elevation="0dp"
+                app:icon="@drawable/ic_plus_line"
+                app:iconGravity="textStart"
+                app:iconSize="16dp"
+                app:iconTint="@color/text_dark"
+                app:strokeColor="#D9FFFFFF"
+                app:strokeWidth="1dp" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStartScan"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="开始智能识别  →"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/card_dark"
+            app:cornerRadius="20dp"
+            app:elevation="0dp" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,1221 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "early",
+  "target": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "1277b909231f3f5d63d87775fc8ff59a215fb3244268d72a3570678833356a4b",
+    "file_count": 13,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "7dfcaa657718892cca692b69a079d333eb3f7a9297f8ee391a29f9f05f76f556"
+      },
+      {
+        "file": "02_agenda.svg",
+        "sha256": "242cc7a5ac0cbf7fdec9c7a29afd6cab78c9d319fd74cdb63c60ab0ec2e4e74b"
+      },
+      {
+        "file": "03_need.svg",
+        "sha256": "594be31fa301fb583e447b9580b03d05e2a6ac265e4d56e1c40da030fd78f751"
+      },
+      {
+        "file": "04_users.svg",
+        "sha256": "bea9462cce41c292caf719b3a4af4179b88068a84c05df9251baa42598d6f1a1"
+      },
+      {
+        "file": "05_solution.svg",
+        "sha256": "0f459d5e8f926792d50f8a253f9f317e7bfc8d47bab9d649059f314df1ddb33a"
+      },
+      {
+        "file": "06_ai_case.svg",
+        "sha256": "db33a1fe19c5de630bf8e4ddec0313f6d4e46e36b6d058a65ae4b290f0c83049"
+      },
+      {
+        "file": "07_ai_fields.svg",
+        "sha256": "18b368440801e84577426a9abcedb4071d34a3e7554cce9fd2fa4d80d90d4ce9"
+      },
+      {
+        "file": "08_scenarios.svg",
+        "sha256": "a7f6b812f8480be2426311741bf8d6416bd17c6e430197330b14fa1bdf6b298f"
+      },
+      {
+        "file": "09_star_map.svg",
+        "sha256": "edda45545e6489dc0c9cb6d01dfa7ab4406fa8a627c8a4d834fd8f2278b6b5cf"
+      },
+      {
+        "file": "10_competition.svg",
+        "sha256": "3d3a29b644e88a15c56494ad88d54162400397901c937d964d578bb73020ad48"
+      },
+      {
+        "file": "11_technology.svg",
+        "sha256": "ab8a0bed1bf7678e816c1914a07d2afcca615d095ee49a84d892f313856de157"
+      },
+      {
+        "file": "12_innovation.svg",
+        "sha256": "7e7ab4b2016025204513206efb4bed2402b69e080a1d1122cba1df0a323811b2"
+      },
+      {
+        "file": "13_closing.svg",
+        "sha256": "c41432674352397f6bfd51e036bd80ce42c52ec4831227bd77c8c121d9207066"
+      }
+    ]
+  },
+  "summary": {
+    "total": 13,
+    "passed": 1,
+    "warnings": 9,
+    "errors": 3
+  },
+  "issue_types": {
+    "Font issues": 3
+  },
+  "categories": {
+    "blocking": {
+      "count": 3,
+      "issues": [
+        {
+          "file": "02_agenda.svg",
+          "message": "spec_lock typography-size recurrence: undeclared font-size 39 (5 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock."
+        },
+        {
+          "file": "09_star_map.svg",
+          "message": "spec_lock typography-size recurrence: undeclared font-size 28 (3 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock."
+        },
+        {
+          "file": "12_innovation.svg",
+          "message": "spec_lock typography-size recurrence: undeclared font-size 28 (5 occurrences), 35 (5 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock."
+        }
+      ]
+    },
+    "introduced": {
+      "count": 16,
+      "issues": [
+        {
+          "file": "03_need.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): text[5]:fill '#202322' -> None; rect[15]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "04_users.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): text[5]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "05_solution.svg",
+          "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"product-copy\"> x=64.0, y=369.0..403.0, 2 lines; <g id=\"product-copy\"> x=64.0, y=524.0..558.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "06_ai_case.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[50]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "07_ai_fields.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[30]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "07_ai_fields.svg",
+          "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"evidence-notice\"> x=442.0, y=274.0..342.0, 3 lines; <g id=\"field-list-right\"> x=906.0, y=514.0..548.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "08_scenarios.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): circle[17]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "10_competition.svg",
+          "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table fallback text is missing from metadata columns/rows and will disappear with --native-charts-and-tables: '知识库与数据库', '面向课程、实验', '与材料提交' (blocks --native-charts-and-tables export)"
+        },
+        {
+          "file": "10_competition.svg",
+          "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table whole row 3 fill #F5F4F1 is not projected to cell fill (blocks --native-charts-and-tables export)"
+        },
+        {
+          "file": "10_competition.svg",
+          "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table whole row 5 fill #F5F4F1 is not projected to cell fill (blocks --native-charts-and-tables export)"
+        },
+        {
+          "file": "10_competition.svg",
+          "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table first-column text style not projected from fallback: bold, color #000000 (blocks --native-charts-and-tables export)"
+        },
+        {
+          "file": "10_competition.svg",
+          "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table body text color #000000 is not projected to cell color, defaults.run.color, or style.body_text (blocks --native-charts-and-tables export)"
+        },
+        {
+          "file": "11_technology.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[26]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "11_technology.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"engineering-principles\"> x=916.0, y=382.0..414.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "12_innovation.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[18]:fill '#202322' -> None; rect[20]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "13_closing.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"closing-message\"> x=390.0, y=252.0..324.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {
+      "#4F564F": [
+        "04_users.svg"
+      ],
+      "#9A9E9B": [
+        "03_need.svg",
+        "04_users.svg",
+        "05_solution.svg",
+        "06_ai_case.svg",
+        "07_ai_fields.svg",
+        "08_scenarios.svg",
+        "09_star_map.svg",
+        "10_competition.svg",
+        "11_technology.svg",
+        "12_innovation.svg"
+      ],
+      "#DCD6EB": [
+        "05_solution.svg"
+      ],
+      "#E5F0BD": [
+        "10_competition.svg"
+      ],
+      "#F5F5F3": [
+        "06_ai_case.svg"
+      ],
+      "#FFFFFF": [
+        "02_agenda.svg",
+        "03_need.svg",
+        "04_users.svg",
+        "06_ai_case.svg",
+        "07_ai_fields.svg",
+        "08_scenarios.svg",
+        "10_competition.svg",
+        "11_technology.svg",
+        "12_innovation.svg",
+        "13_closing.svg"
+      ]
+    },
+    "fonts": {
+      "Arial": [
+        "02_agenda.svg",
+        "05_solution.svg",
+        "09_star_map.svg",
+        "12_innovation.svg"
+      ]
+    },
+    "sizes": {
+      "21": [
+        "05_solution.svg"
+      ],
+      "28": [
+        "09_star_map.svg",
+        "12_innovation.svg"
+      ],
+      "35": [
+        "12_innovation.svg"
+      ],
+      "39": [
+        "02_agenda.svg"
+      ],
+      "48": [
+        "05_solution.svg"
+      ],
+      "56": [
+        "13_closing.svg"
+      ],
+      "84": [
+        "02_agenda.svg"
+      ]
+    }
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 13,
+    "totals": {
+      "text_elements": 284,
+      "image_placements": 14,
+      "icons": 17,
+      "svg_geometry_elements": 122,
+      "preset_shapes": 0,
+      "page_frame_elements": 23,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 1,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 5,
+      "icons": 4,
+      "presets": 0,
+      "charts": 0,
+      "tables": 1,
+      "formulas": 0,
+      "inline_emphasis_runs": 1,
+      "gradient_uses": 0,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 0,
+    "geometry_elements": {
+      "circle": 16,
+      "ellipse": 0,
+      "line": 31,
+      "path": 1,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 74
+    },
+    "preset_names": {},
+    "native_objects": {
+      "chart": 0,
+      "formula_block": 0,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 1
+    },
+    "image_page_max_frame_share_range": [
+      0.0434,
+      0.2143
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 9,
+          "images": {
+            "placements": 1,
+            "files": [
+              "image1.png"
+            ],
+            "max_frame_share": 0.0913
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 3,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 9,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "7dfcaa657718892cca692b69a079d333eb3f7a9297f8ee391a29f9f05f76f556"
+    },
+    {
+      "file": "02_agenda.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\02_agenda.svg",
+      "exists": true,
+      "errors": [
+        "spec_lock typography-size recurrence: undeclared font-size 39 (5 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock."
+      ],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 20,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 1
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 20,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "84": 1
+        }
+      },
+      "passed": false,
+      "source_sha256": "242cc7a5ac0cbf7fdec9c7a29afd6cab78c9d319fd74cdb63c60ab0ec2e4e74b"
+    },
+    {
+      "file": "03_need.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\03_need.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): text[5]:fill '#202322' -> None; rect[15]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 22,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 4,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 7,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 22,
+        "tspan_elements": 1,
+        "contextual_values": {
+          "colors": [
+            "#9A9E9B",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "594be31fa301fb583e447b9580b03d05e2a6ac265e4d56e1c40da030fd78f751"
+    },
+    {
+      "file": "04_users.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\04_users.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): text[5]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 24,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 24,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#4F564F",
+            "#9A9E9B",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "bea9462cce41c292caf719b3a4af4179b88068a84c05df9251baa42598d6f1a1"
+    },
+    {
+      "file": "05_solution.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\05_solution.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"product-copy\"> x=64.0, y=369.0..403.0, 2 lines; <g id=\"product-copy\"> x=64.0, y=524.0..558.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 2,
+            "files": [
+              "image2.png",
+              "image3.png"
+            ],
+            "max_frame_share": 0.1738
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#9A9E9B",
+            "#DCD6EB"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "21": 2,
+          "48": 1
+        }
+      },
+      "passed": true,
+      "source_sha256": "0f459d5e8f926792d50f8a253f9f317e7bfc8d47bab9d649059f314df1ddb33a"
+    },
+    {
+      "file": "06_ai_case.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\06_ai_case.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[50]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 8,
+            "files": [
+              "AI生成代办.png",
+              "p06_01_header.png",
+              "p06_02_summary.png",
+              "p06_03_overview.png",
+              "p06_04_time.png",
+              "p06_05_place.png",
+              "p06_06_plan.png",
+              "p06_07_actions.png"
+            ],
+            "max_frame_share": 0.1823
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 11,
+              "circle": 3,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 8,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 1,
+        "contextual_values": {
+          "colors": [
+            "#9A9E9B",
+            "#F5F5F3",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "db33a1fe19c5de630bf8e4ddec0313f6d4e46e36b6d058a65ae4b290f0c83049"
+    },
+    {
+      "file": "07_ai_fields.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\07_ai_fields.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[30]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"evidence-notice\"> x=442.0, y=274.0..342.0, 3 lines; <g id=\"field-list-right\"> x=906.0, y=514.0..548.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 34,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 5,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 34,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#9A9E9B",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "18b368440801e84577426a9abcedb4071d34a3e7554cce9fd2fa4d80d90d4ce9"
+    },
+    {
+      "file": "08_scenarios.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\08_scenarios.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): circle[17]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 25,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 4,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 25,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#9A9E9B",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "a7f6b812f8480be2426311741bf8d6416bd17c6e430197330b14fa1bdf6b298f"
+    },
+    {
+      "file": "09_star_map.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\09_star_map.svg",
+      "exists": true,
+      "errors": [
+        "spec_lock typography-size recurrence: undeclared font-size 28 (3 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock."
+      ],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 15,
+          "images": {
+            "placements": 2,
+            "files": [
+              "image4.png",
+              "star-map-detail.png"
+            ],
+            "max_frame_share": 0.2143
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 15,
+        "tspan_elements": 3,
+        "contextual_values": {
+          "colors": [
+            "#9A9E9B"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": false,
+      "source_sha256": "edda45545e6489dc0c9cb6d01dfa7ab4406fa8a627c8a4d834fd8f2278b6b5cf"
+    },
+    {
+      "file": "10_competition.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\10_competition.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table fallback text is missing from metadata columns/rows and will disappear with --native-charts-and-tables: '知识库与数据库', '面向课程、实验', '与材料提交' (blocks --native-charts-and-tables export)",
+        "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table whole row 3 fill #F5F4F1 is not projected to cell fill (blocks --native-charts-and-tables export)",
+        "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table whole row 5 fill #F5F4F1 is not projected to cell fill (blocks --native-charts-and-tables export)",
+        "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table first-column text style not projected from fallback: bold, color #000000 (blocks --native-charts-and-tables export)",
+        "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table body text color #000000 is not projected to cell color, defaults.run.color, or style.body_text (blocks --native-charts-and-tables export)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 45,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 13,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 10,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 45,
+        "tspan_elements": 0,
+        "hyperlinks": 4,
+        "contextual_values": {
+          "colors": [
+            "#9A9E9B",
+            "#E5F0BD",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "3d3a29b644e88a15c56494ad88d54162400397901c937d964d578bb73020ad48"
+    },
+    {
+      "file": "11_technology.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\11_technology.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[26]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"engineering-principles\"> x=916.0, y=382.0..414.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 23,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 6,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 23,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#9A9E9B",
+            "#FFFFFF"
+          ]
+        }
+      },
+      "passed": true,
+      "source_sha256": "ab8a0bed1bf7678e816c1914a07d2afcca615d095ee49a84d892f313856de157"
+    },
+    {
+      "file": "12_innovation.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\12_innovation.svg",
+      "exists": true,
+      "errors": [
+        "spec_lock typography-size recurrence: undeclared font-size 28 (5 occurrences), 35 (5 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock."
+      ],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[18]:fill '#202322' -> None; rect[20]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 26,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Arial",
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 26,
+        "tspan_elements": 6,
+        "contextual_values": {
+          "colors": [
+            "#9A9E9B",
+            "#FFFFFF"
+          ],
+          "font_families": [
+            "Arial"
+          ]
+        }
+      },
+      "passed": false,
+      "source_sha256": "7e7ab4b2016025204513206efb4bed2402b69e080a1d1122cba1df0a323811b2"
+    },
+    {
+      "file": "13_closing.svg",
+      "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_revision_20261125\\svg_output\\13_closing.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"closing-message\"> x=390.0, y=252.0..324.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 7,
+          "images": {
+            "placements": 1,
+            "files": [
+              "image1.png"
+            ],
+            "max_frame_share": 0.0434
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 1,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial",
+          "SimHei, Arial"
+        ],
+        "text_elements": 7,
+        "tspan_elements": 0,
+        "contextual_values": {
+          "colors": [
+            "#FFFFFF"
+          ]
+        },
+        "sparse_typography_sizes": {
+          "56": 2
+        }
+      },
+      "passed": true,
+      "source_sha256": "c41432674352397f6bfd51e036bd80ce42c52ec4831227bd77c8c121d9207066"
+    }
+  ]
+}

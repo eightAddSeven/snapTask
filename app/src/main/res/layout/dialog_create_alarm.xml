@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="10dp"
+        android:paddingEnd="24dp">
+
+        <EditText
+            android:id="@+id/alarmTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_edit_field"
+            android:hint="@string/inbox_alarm_title_hint"
+            android:inputType="textCapSentences"
+            android:maxLength="100"
+            android:minHeight="48dp"
+            android:padding="12dp"
+            android:textColor="@color/text_dark"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="15sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/alarmDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/text_dark"
+            app:backgroundTint="@color/edit_field_surface"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/ic_nav_calendar"
+            app:iconTint="@color/text_dark" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/alarmTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_dark"
+            app:backgroundTint="@color/edit_field_surface"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/ic_clock_small_line"
+            app:iconTint="@color/text_dark" />
+
+        <TextView
+            android:id="@+id/alarmTimingNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="6dp"
+            android:text="@string/inbox_alarm_inexact_hint"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

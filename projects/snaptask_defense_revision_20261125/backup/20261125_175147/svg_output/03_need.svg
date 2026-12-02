@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322">
+    <text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#202322" font-weight="bold">需求洞察</text>
+    <text x="390" y="36" fill="#9A9E9B">核心体验</text><text x="530" y="36" fill="#9A9E9B">场景设计</text>
+    <text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" fill="#9A9E9B">技术实现</text>
+    <rect x="248" y="42" width="68" height="4" fill="#C9DE7A"/>
+  </g>
+  <g id="title" data-pptx-bounds="64 66 1152 80" font-family="SimHei, Arial" fill="#202322">
+    <text x="64" y="112" font-size="44" font-weight="bold">真正耗时的不是完成任务，而是把通知整理成计划</text>
+  </g>
+  <g id="notice" data-pptx-bounds="64 174 500 350" fill="#202322">
+    <rect x="64" y="174" width="500" height="350" rx="16" fill="#FFFFFF" stroke="#C9CCC8" stroke-width="2"/>
+    <rect x="64" y="174" width="500" height="50" rx="16" fill="#202322"/>
+    <circle cx="96" cy="199" r="7" fill="#C9DE7A"/><circle cx="120" cy="199" r="7" fill="#B8AFD9"/><circle cx="144" cy="199" r="7" fill="#FFFFFF"/>
+    <text x="88" y="267" font-size="18" fill="#6D736F">课程群通知</text>
+    <text x="88" y="310" font-size="22" font-weight="bold">@全体成员 软件测试开始上机</text>
+    <text x="88" y="350" font-size="20">共安排四次，时间不同，地点为<tspan x="88" dy="36">计算机学院116机房。</tspan></text>
+    <line x1="88" y1="422" x2="536" y2="422" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="88" y="462" font-size="18" fill="#6D736F">看完之后，用户仍然需要自己判断：</text>
+    <text x="88" y="500" font-size="20" font-weight="bold">有几个任务？什么时候做？在哪里？</text>
+  </g>
+  <g id="manual-chain" data-pptx-bounds="620 174 596 350" fill="#202322">
+    <line x1="686" y1="220" x2="686" y2="480" stroke="#C9CCC8" stroke-width="4"/>
+    <circle cx="686" cy="220" r="28" fill="#C9DE7A"/><use data-icon="tabler-outline/mail" x="668" y="202" width="36" height="36" fill="#202322" stroke-width="2"/>
+    <circle cx="686" cy="307" r="28" fill="#E9E9E6"/><use data-icon="tabler-outline/brain" x="668" y="289" width="36" height="36" fill="#202322" stroke-width="2"/>
+    <circle cx="686" cy="394" r="28" fill="#B8AFD9"/><use data-icon="tabler-outline/checklist" x="668" y="376" width="36" height="36" fill="#202322" stroke-width="2"/>
+    <circle cx="686" cy="481" r="28" fill="#E9E9E6"/><use data-icon="tabler-outline/calendar" x="668" y="463" width="36" height="36" fill="#202322" stroke-width="2"/>
+    <text x="748" y="226" font-size="24" font-weight="bold">阅读</text><text x="856" y="226" font-size="18" fill="#6D736F">从聊天和平台找到通知</text>
+    <text x="748" y="313" font-size="24" font-weight="bold">提炼</text><text x="856" y="313" font-size="18" fill="#6D736F">判断行动要求和截止时间</text>
+    <text x="748" y="400" font-size="24" font-weight="bold">记录</text><text x="856" y="400" font-size="18" fill="#6D736F">逐项填写标题、时间和地点</text>
+    <text x="748" y="487" font-size="24" font-weight="bold">安排</text><text x="856" y="487" font-size="18" fill="#6D736F">再决定先做什么、何时开始</text>
+  </g>
+  <g id="takeaway" data-pptx-bounds="64 558 1152 72">
+    <rect x="64" y="558" width="1152" height="72" fill="#202322"/>
+    <text x="96" y="604" font-size="24" font-weight="bold" fill="#FFFFFF">用户真正缺少的不是另一张清单，而是把通知转成行动的过程</text>
+    <rect x="64" y="558" width="12" height="72" fill="#C9DE7A"/>
+  </g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 666 36 20"><text x="1216" y="682" text-anchor="end" font-size="14" fill="#6D736F">03</text></g>
+</svg>

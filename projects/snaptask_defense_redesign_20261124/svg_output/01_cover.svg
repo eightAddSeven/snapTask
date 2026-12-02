@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="cover" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <rect id="accent-field" data-pptx-role="decoration" x="760" y="0" width="520" height="720" fill="#202322"/>
+  <rect id="accent-rule" data-pptx-role="decoration" x="64" y="56" width="104" height="8" fill="#C9DE7A"/>
+  <g id="cover-title" data-pptx-bounds="64 104 620 220" font-family="SimHei, Arial" fill="#202322">
+    <text x="64" y="172" font-size="72" font-weight="bold">SNAPTASK</text>
+    <text x="64" y="230" font-size="32">截图生成待办，智能安排时间</text>
+    <text x="64" y="286" font-size="24" font-family="Microsoft YaHei, Arial" fill="#6D736F">让通知中的任务，直接成为可执行的计划</text>
+  </g>
+  <g id="cover-student" data-pptx-bounds="64 410 590 190" fill="#202322">
+    <line x1="64" y1="410" x2="648" y2="410" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="64" y="454" font-size="18" fill="#6D736F">智能终端 · 课程答辩</text>
+    <text x="64" y="504" font-size="24" font-weight="bold">白佳琪</text>
+    <text x="198" y="504" font-size="20">20241000547</text>
+    <text x="64" y="544" font-size="18" fill="#6D736F">班级 197241　指导教师 杨林权</text>
+    <text x="64" y="582" font-size="18" fill="#6D736F">中国地质大学（武汉）· 计算机与人工智能学院</text>
+  </g>
+  <g id="cover-logo" data-pptx-bounds="810 170 390 390">
+    <circle cx="1005" cy="365" r="190" fill="#F5F4F1"/>
+    <image href="../images/image1.png" x="860" y="220" width="290" height="290" preserveAspectRatio="xMidYMid meet"/>
+    <text x="1005" y="552" text-anchor="middle" font-size="18" fill="#C9DE7A" letter-spacing="2">SCREENSHOT → ACTION</text>
+  </g>
+</svg>

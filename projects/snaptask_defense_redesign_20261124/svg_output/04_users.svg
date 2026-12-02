@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322">
+    <text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#202322" font-weight="bold">需求洞察</text>
+    <text x="390" y="36" fill="#9A9E9B">核心体验</text><text x="530" y="36" fill="#9A9E9B">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" fill="#9A9E9B">技术实现</text>
+    <rect x="248" y="42" width="68" height="4" fill="#C9DE7A"/>
+  </g>
+  <g id="title" data-pptx-bounds="64 66 1152 80" font-family="SimHei, Arial" fill="#202322"><text x="64" y="112" font-size="44" font-weight="bold">任务入口已经改变，传统待办仍要求手动录入</text></g>
+  <g id="student-field" data-pptx-bounds="64 172 552 360">
+    <rect x="64" y="172" width="552" height="360" fill="#C9DE7A"/>
+    <use data-icon="tabler-outline/user" x="96" y="204" width="52" height="52" fill="#202322" stroke-width="2"/>
+    <text x="170" y="244" font-size="32" font-weight="bold" font-family="SimHei, Arial">大学生</text>
+    <text x="96" y="305" font-size="22" font-weight="bold">核心用户</text>
+    <text x="96" y="350" font-size="20">课程群 · 学习通 · 雨课堂 · QQ · 邮件</text>
+    <line x1="96" y1="380" x2="580" y2="380" stroke="#202322" stroke-width="2" stroke-opacity="0.25"/>
+    <text x="96" y="422" font-size="20">作业与实验安排</text><text x="356" y="422" font-size="20">奖学金与比赛报名</text>
+    <text x="96" y="466" font-size="20">社团、会议和材料提交</text>
+    <text x="96" y="510" font-size="18" fill="#4F564F">人工整理麻烦，而且容易漏</text>
+  </g>
+  <g id="worker-field" data-pptx-bounds="652 172 564 360">
+    <rect x="652" y="172" width="564" height="360" fill="#202322"/>
+    <use data-icon="tabler-outline/device-mobile" x="684" y="204" width="52" height="52" fill="#C9DE7A" stroke-width="2"/>
+    <text x="758" y="244" font-size="32" font-weight="bold" font-family="SimHei, Arial" fill="#FFFFFF">职场人</text>
+    <text x="684" y="305" font-size="22" font-weight="bold" fill="#FFFFFF">扩展用户</text>
+    <text x="684" y="350" font-size="20" fill="#FFFFFF">上司消息 · 邮件 · 群聊 · 会议记录</text>
+    <line x1="684" y1="380" x2="1180" y2="380" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.22"/>
+    <text x="684" y="422" font-size="20" fill="#FFFFFF">提取负责人和截止时间</text>
+    <text x="684" y="466" font-size="20" fill="#FFFFFF">根据轻重缓急安排执行</text>
+    <text x="684" y="510" font-size="18" fill="#C9CCC8">新增任务后自动调整计划</text>
+  </g>
+  <g id="shared-pain" data-pptx-bounds="64 566 1152 64">
+    <text x="64" y="608" font-size="24" font-weight="bold">共同痛点：</text>
+    <text x="218" y="608" font-size="24">任务多且杂、容易遗漏、难以排序</text>
+    <rect x="1010" y="580" width="206" height="40" rx="20" fill="#B8AFD9"/>
+    <text x="1113" y="607" text-anchor="middle" font-size="18" font-weight="bold">需要助手记录</text>
+  </g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 666 36 20"><text x="1216" y="682" text-anchor="end" font-size="14" fill="#6D736F">04</text></g>
+</svg>

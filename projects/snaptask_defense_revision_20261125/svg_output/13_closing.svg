@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="ending" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#202322"/>
+  <rect id="accent-block" data-pptx-role="decoration" x="0" y="0" width="22" height="720" fill="#C9DE7A"/>
+  <g id="closing-logo" data-pptx-bounds="74 96 260 260"><circle cx="204" cy="226" r="130" fill="#F5F4F1"/><image href="../images/image1.png" x="104" y="126" width="200" height="200" preserveAspectRatio="xMidYMid meet"/></g>
+  <g id="closing-message" data-pptx-bounds="390 118 826 360" fill="#FFFFFF">
+    <text x="390" y="176" font-size="18" font-weight="bold" fill="#C9DE7A" letter-spacing="2">SNAPTASK · FINAL TAKEAWAY</text>
+    <text x="390" y="252" font-size="56" font-weight="bold" font-family="SimHei, Arial">让每一条通知，</text>
+    <text x="390" y="324" font-size="56" font-weight="bold" font-family="SimHei, Arial">都有明确的下一步</text>
+    <line x1="390" y1="370" x2="1120" y2="370" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.25"/>
+    <text x="390" y="420" font-size="22" fill="#C9CCC8">截图快速录入 · AI场景理解 · 自动安排执行 · 星图持续激励</text>
+  </g>
+  <g id="closing-qa" data-pptx-bounds="74 500 1142 120" fill="#FFFFFF">
+    <text x="74" y="570" font-size="72" font-weight="bold">Q&amp;A</text>
+    <text x="1216" y="548" text-anchor="end" font-size="20" fill="#C9CCC8">白佳琪 · 20241000547</text>
+    <text x="1216" y="584" text-anchor="end" font-size="18" fill="#C9CCC8">智能终端课程答辩</text>
+  </g>
+</svg>

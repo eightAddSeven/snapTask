@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322">
+    <text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#9A9E9B">需求洞察</text><text x="390" y="36" fill="#9A9E9B">核心体验</text><text x="530" y="36" font-weight="bold">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" fill="#9A9E9B">技术实现</text><rect x="528" y="42" width="68" height="4" fill="#C9DE7A"/>
+  </g>
+  <g id="title" data-pptx-bounds="64 66 1152 70" font-family="SimHei, Arial" fill="#202322"><text x="64" y="112" font-size="44" font-weight="bold">每完成一个任务，星图就多一颗星</text></g>
+  <g id="star-map-screens" data-pptx-bounds="64 143 741 510">
+    <image href="../images/image4.png" x="64" y="143" width="230" height="503" preserveAspectRatio="xMidYMid meet"/>
+    <image href="../images/star-map-detail.png" x="325" y="192" width="480" height="411.43" preserveAspectRatio="xMidYMid meet"/>
+    <text x="325" y="638" font-size="18" fill="#6D736F">完成星图局部放大</text>
+  </g>
+  <g id="star-map-mechanism" data-pptx-bounds="854 167 362 478" fill="#202322">
+    <rect x="854" y="178" width="42" height="5" fill="#C9DE7A"/>
+    <text x="854" y="234" font-size="32" font-weight="bold">点亮小狗伙伴</text>
+    <text x="854" y="274" font-size="22" fill="#6D736F">任务类型不同，伙伴也不同。<tspan x="854" dy="32">任务越难，边框星光越醒目。</tspan></text>
+    <line x1="854" y1="335" x2="1216" y2="335" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="854" y="386" font-size="32" font-weight="bold">解锁星座形状</text>
+    <text x="854" y="426" font-size="22" fill="#6D736F">完成数量达到对应点位时，<tspan x="854" dy="32">星图会组成星座并显示名称。</tspan></text>
+    <line x1="854" y1="486" x2="1216" y2="486" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="854" y="537" font-size="32" font-weight="bold">回看完成记录</text>
+    <text x="854" y="577" font-size="22" fill="#6D736F">点按伙伴可查看任务详情<tspan x="854" dy="32">和完成时间。</tspan></text>
+  </g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 670 36 18"><text x="1216" y="684" text-anchor="end" font-family="Arial" font-size="14" fill="#6D736F">09</text></g>
+</svg>

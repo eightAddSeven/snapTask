@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322">
+    <text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#9A9E9B">需求洞察</text><text x="390" y="36" font-weight="bold">核心体验</text><text x="530" y="36" fill="#9A9E9B">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" fill="#9A9E9B">技术实现</text><rect x="388" y="42" width="68" height="4" fill="#C9DE7A"/>
+  </g>
+  <g id="title" data-pptx-bounds="64 66 1152 80" font-family="SimHei, Arial" fill="#202322"><text x="64" y="112" font-size="44" font-weight="bold">AI不只提取标题，而是补全执行所需信息</text></g>
+  <g id="field-list-left" data-pptx-bounds="64 174 310 410" fill="#202322">
+    <text x="64" y="202" font-size="18" font-weight="bold" fill="#6D736F">STRUCTURED FIELDS</text>
+    <line x1="64" y1="222" x2="374" y2="222" stroke="#C9CCC8" stroke-width="2"/>
+    <use data-icon="tabler-outline/checklist" x="64" y="252" width="38" height="38" fill="#202322" stroke-width="2"/><text x="120" y="280" font-size="22" font-weight="bold">任务数量</text><text x="120" y="310" font-size="18" fill="#6D736F">一条通知可拆为多个待办</text>
+    <use data-icon="tabler-outline/clock" x="64" y="338" width="38" height="38" fill="#202322" stroke-width="2"/><text x="120" y="366" font-size="22" font-weight="bold">时间语义</text><text x="120" y="396" font-size="18" fill="#6D736F">固定时段 / 截止 / 待定</text>
+    <use data-icon="tabler-outline/map-pin" x="64" y="424" width="38" height="38" fill="#202322" stroke-width="2"/><text x="120" y="452" font-size="22" font-weight="bold">提交渠道</text><text x="120" y="482" font-size="18" fill="#6D736F">学习通、QQ、雨课堂、系统</text>
+    <use data-icon="tabler-outline/mail" x="64" y="510" width="38" height="38" fill="#202322" stroke-width="2"/><text x="120" y="538" font-size="22" font-weight="bold">核心提醒</text><text x="120" y="568" font-size="18" fill="#6D736F">邮箱、负责人、地点与材料</text>
+  </g>
+  <g id="evidence-notice" data-pptx-bounds="414 174 452 392" fill="#202322">
+    <rect x="414" y="174" width="452" height="392" fill="#FFFFFF" stroke="#C9CCC8" stroke-width="2"/>
+    <rect x="414" y="174" width="452" height="54" fill="#202322"/>
+    <text x="442" y="209" font-size="18" font-weight="bold" fill="#FFFFFF">原始通知 · 证据保留</text>
+    <text x="442" y="274" font-size="20">请于10月24日前在奖学金系统</text>
+    <text x="442" y="308" font-size="20">完成申报，纸质材料于10月26日</text>
+    <text x="442" y="342" font-size="20">中午前交至学工组。</text>
+    <line x1="442" y1="378" x2="838" y2="378" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="442" y="422" font-size="20">如有问题发送至</text>
+    <text x="442" y="458" font-size="20" font-weight="bold">award@example.edu.cn</text>
+    <rect x="442" y="496" width="190" height="42" rx="21" fill="#C9DE7A"/>
+    <text x="537" y="524" text-anchor="middle" font-size="18" font-weight="bold">缺失信息 → 待确认</text>
+  </g>
+  <g id="field-list-right" data-pptx-bounds="906 174 310 392" fill="#202322">
+    <text x="906" y="202" font-size="18" font-weight="bold" fill="#6D736F">EXECUTION JUDGEMENT</text>
+    <line x1="906" y1="222" x2="1216" y2="222" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="906" y="276" font-size="72" font-weight="bold">2</text><text x="976" y="270" font-size="22" font-weight="bold">个任务</text>
+    <text x="906" y="332" font-size="20">2个截止时间</text><text x="1080" y="332" font-size="20">1个平台</text>
+    <text x="906" y="376" font-size="20">1个接收邮箱</text>
+    <line x1="906" y1="410" x2="1216" y2="410" stroke="#C9CCC8" stroke-width="2"/>
+    <use data-icon="tabler-outline/brain" x="906" y="438" width="42" height="42" fill="#B8AFD9" stroke-width="2"/>
+    <text x="966" y="468" font-size="22" font-weight="bold">执行判断</text>
+    <text x="906" y="514" font-size="18" fill="#6D736F">预计耗时 · 难度 · 优先级</text>
+    <text x="906" y="548" font-size="18" fill="#6D736F">可完成性 · 证据可信度</text>
+  </g>
+  <g id="ai-takeaway" data-pptx-bounds="64 594 1152 44"><rect x="64" y="594" width="1152" height="44" fill="#B8AFD9"/><text x="640" y="624" text-anchor="middle" font-size="20" font-weight="bold">信息不完整时保留待确认，而不是强行猜测</text></g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 666 36 20"><text x="1216" y="682" text-anchor="end" font-size="14" fill="#6D736F">07</text></g>
+</svg>

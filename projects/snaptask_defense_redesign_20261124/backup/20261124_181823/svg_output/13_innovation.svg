@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322"><text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#9A9E9B">需求洞察</text><text x="390" y="36" fill="#9A9E9B">核心体验</text><text x="530" y="36" fill="#9A9E9B">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" font-weight="bold">技术实现</text><rect x="808" y="42" width="68" height="4" fill="#C9DE7A"/></g>
+  <g id="title" data-pptx-bounds="64 66 1152 80" font-family="SimHei, Arial" fill="#202322"><text x="64" y="112" font-size="44" font-weight="bold">SnapTask完成了四次关键跨越</text></g>
+  <g id="innovation-path" data-pptx-bounds="64 162 1152 420" fill="#202322">
+    <line x1="122" y1="210" x2="1058" y2="510" stroke="#C9CCC8" stroke-width="6"/>
+    <circle cx="122" cy="210" r="52" fill="#C9DE7A"/><text x="122" y="224" text-anchor="middle" font-size="32" font-weight="bold">01</text>
+    <text x="204" y="198" font-size="22" fill="#6D736F">输入方式</text><text x="204" y="236" font-size="32" font-weight="bold">手动录入 → 截图生成</text>
+    <circle cx="430" cy="310" r="52" fill="#B8AFD9"/><text x="430" y="324" text-anchor="middle" font-size="32" font-weight="bold">02</text>
+    <text x="512" y="298" font-size="22" fill="#6D736F">理解能力</text><text x="512" y="336" font-size="32" font-weight="bold">信息提取 → 任务理解</text>
+    <circle cx="738" cy="410" r="52" fill="#202322"/><text x="738" y="424" text-anchor="middle" font-size="32" font-weight="bold" fill="#FFFFFF">03</text>
+    <text x="820" y="398" font-size="22" fill="#6D736F">执行方式</text><text x="820" y="436" font-size="32" font-weight="bold">静态清单 → 动态排程</text>
+    <circle cx="1046" cy="510" r="52" fill="#C9DE7A"/><text x="1046" y="524" text-anchor="middle" font-size="32" font-weight="bold">04</text>
+    <text x="64" y="506" font-size="22" fill="#6D736F">反馈方式</text><text x="64" y="544" font-size="32" font-weight="bold">完成数字 → 星图激励</text>
+  </g>
+  <g id="innovation-summary" data-pptx-bounds="64 602 1152 52"><rect x="64" y="602" width="1152" height="52" fill="#202322"/><text x="640" y="637" text-anchor="middle" font-size="22" font-weight="bold" fill="#FFFFFF">创新不是一个孤立功能，而是连续改变任务的输入、理解、安排与反馈</text></g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 670 36 18"><text x="1216" y="684" text-anchor="end" font-size="14" fill="#6D736F">13</text></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322">
+    <text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#9A9E9B">需求洞察</text><text x="390" y="36" fill="#9A9E9B">核心体验</text><text x="530" y="36" font-weight="bold">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" fill="#9A9E9B">技术实现</text><rect x="528" y="42" width="68" height="4" fill="#C9DE7A"/>
+  </g>
+  <g id="title" data-pptx-bounds="64 66 1152 80" font-family="SimHei, Arial" fill="#202322"><text x="64" y="112" font-size="44" font-weight="bold">不同通知，需要不同的任务理解方式</text></g>
+  <g id="scenario-rows" data-pptx-bounds="64 166 1152 424" fill="#202322">
+    <line x1="180" y1="174" x2="180" y2="574" stroke="#C9CCC8" stroke-width="4"/>
+    <circle cx="180" cy="218" r="28" fill="#C9DE7A"/><text x="180" y="227" text-anchor="middle" font-size="18" font-weight="bold">01</text>
+    <circle cx="180" cy="318" r="28" fill="#202322"/><text x="180" y="327" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFFFFF">02</text>
+    <circle cx="180" cy="418" r="28" fill="#B8AFD9"/><text x="180" y="427" text-anchor="middle" font-size="18" font-weight="bold">03</text>
+    <circle cx="180" cy="518" r="28" fill="#E9E9E6"/><text x="180" y="527" text-anchor="middle" font-size="18" font-weight="bold">04</text>
+    <text x="64" y="224" font-size="24" font-weight="bold">作业提交</text><text x="246" y="208" font-size="20">识别学习通、QQ、雨课堂等平台</text><text x="246" y="240" font-size="18" fill="#6D736F">→ 生成截止任务，并突出提交入口</text>
+    <line x1="246" y1="266" x2="1216" y2="266" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="64" y="324" font-size="24" font-weight="bold">实验课安排</text><text x="246" y="308" font-size="20">识别四次不同上机时间与统一地点</text><text x="246" y="340" font-size="18" fill="#6D736F">→ 一次确认，一次生成四个固定时间待办</text>
+    <line x1="246" y1="366" x2="1216" y2="366" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="64" y="424" font-size="24" font-weight="bold">材料申报</text><text x="246" y="408" font-size="20">区分线上申请与纸质材料提交</text><text x="246" y="440" font-size="18" fill="#6D736F">→ 拆分任务，并分别设置截止时间</text>
+    <line x1="246" y1="466" x2="1216" y2="466" stroke="#C9CCC8" stroke-width="2"/>
+    <text x="64" y="524" font-size="24" font-weight="bold">邮件任务</text><text x="246" y="508" font-size="20">提取接收邮箱、附件要求与负责人</text><text x="246" y="540" font-size="18" fill="#6D736F">→ 把邮箱作为核心信息提醒</text>
+  </g>
+  <g id="scenario-takeaway" data-pptx-bounds="64 608 1152 46"><rect x="64" y="608" width="1152" height="46" fill="#202322"/><text x="640" y="639" text-anchor="middle" font-size="20" font-weight="bold" fill="#FFFFFF">同一条实验通知中的四次上机，可以一次识别、一次确认、一次创建</text></g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 670 36 18"><text x="1216" y="684" text-anchor="end" font-size="14" fill="#6D736F">08</text></g>
+</svg>

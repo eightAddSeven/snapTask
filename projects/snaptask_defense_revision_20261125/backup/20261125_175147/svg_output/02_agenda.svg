@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="toc" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="agenda-title" data-pptx-bounds="0 0 435 720">
+    <rect x="0" y="0" width="435" height="720" fill="#202322"/>
+    <text x="64" y="95" font-family="Arial" font-size="20" font-weight="bold" fill="#C9DE7A">SNAPTASK</text>
+    <rect x="64" y="233" width="76" height="6" fill="#C9DE7A"/>
+    <text x="60" y="330" font-family="SimHei, Arial" font-size="84" font-weight="bold" fill="#FFFFFF">汇报目录</text>
+    <text x="64" y="395" font-family="Arial" font-size="24" fill="#C9CCC8" letter-spacing="4">CONTENTS</text>
+    <text x="64" y="651" font-size="20" fill="#C9CCC8">智能终端课程答辩</text>
+  </g>
+  <g id="agenda-list" data-pptx-bounds="492 74 724 567" fill="#202322">
+    <path d="M492 84H1216 M492 190H1216 M492 296H1216 M492 402H1216 M492 508H1216 M492 614H1216" fill="none" stroke="#C9CCC8" stroke-width="2"/>
+    <g font-family="Arial" font-size="34" font-weight="bold" fill="#6D736F">
+      <text x="496" y="148">01</text><text x="496" y="254">02</text><text x="496" y="360">03</text><text x="496" y="466">04</text><text x="496" y="572">05</text>
+    </g>
+    <g font-family="SimHei, Arial" font-size="44" font-weight="bold">
+      <text x="584" y="150">需求洞察</text><text x="584" y="256">核心体验</text><text x="584" y="362">场景设计</text><text x="584" y="468">竞争优势</text><text x="584" y="574">技术实现</text>
+    </g>
+    <g font-size="22" fill="#6D736F">
+      <text x="832" y="147">为什么做这款应用</text><text x="832" y="253">截图如何变成待办</text><text x="832" y="359">如何处理校园通知</text><text x="832" y="465">与同类工具有何区别</text><text x="832" y="571">识别与任务管理如何实现</text>
+    </g>
+  </g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 666 36 20"><text x="1216" y="682" text-anchor="end" font-family="Arial" font-size="14" fill="#6D736F">02</text></g>
+</svg>

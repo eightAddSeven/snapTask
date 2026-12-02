@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple WWDC 2025 | Bento Grid Liquid Glass Experience</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700;800&display=swap">
+    <style>
+        :root {
+            --bg-color: #000000;
+            --accent-glow-1: rgba(120, 119, 198, 0.35);
+            --accent-glow-2: rgba(255, 120, 198, 0.25);
+            --accent-glow-3: rgba(0, 210, 255, 0.25);
+            --glass-bg: rgba(255, 255, 255, 0.04);
+            --glass-tint: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.01) 100%);
+            --glass-border: rgba(255, 255, 255, 0.15);
+            --glass-highlight: rgba(255, 255, 255, 0.4);
+            --text-primary: #FFFFFF;
+            --text-secondary: rgba(255, 255, 255, 0.65);
+            --accent-lime: #D4F859;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px 80px 20px;
+            position: relative;
+        }
+
+        /* Fluid Animated Background Mesh */
+        .ambient-mesh {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .glow-blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            animation: floatGlow 18s ease-in-out infinite alternate;
+        }
+
+        .glow-blob-1 {
+            width: 600px;
+            height: 600px;
+            background: var(--accent-glow-1);
+            top: -100px;
+            left: 10%;
+        }
+
+        .glow-blob-2 {
+            width: 500px;
+            height: 500px;
+            background: var(--accent-glow-2);
+            bottom: 5%;
+            right: 5%;
+            animation-delay: -5s;
+        }
+
+        .glow-blob-3 {
+            width: 450px;
+            height: 450px;
+            background: var(--accent-glow-3);
+            top: 40%;
+            left: 40%;
+            animation-delay: -10s;
+        }
+
+        @keyframes floatGlow {
+            0% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(60px, -40px) scale(1.1); }
+            100% { transform: translate(-40px, 80px) scale(0.95); }
+        }
+
+        /* Header Section */
+        header {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            margin-bottom: 50px;
+            max-width: 900px;
+        }
+
+        .apple-logo {
+            font-size: 3rem;
+            margin-bottom: 12px;
+            display: inline-block;
+            background: linear-gradient(180deg, #FFFFFF 0%, rgba(255,255,255,0.5) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header-tag {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 30px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--accent-lime);
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: -1.5px;
+            line-height: 1.1;
+            background: linear-gradient(135deg, #FFFFFF 0%, #A0A0A0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 16px;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        /* Bento Grid Container */
+        .bento-container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 1200px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: minmax(180px, auto);
+            gap: 24px;
+        }
+
+        /* --- Liquid Glass Bento Card Base Style --- */
+        .bento-card {
+            position: relative;
+            border-radius: 32px;
+            padding: 32px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            /* Three-Layer Liquid Glass (1. Distortion/Blur, 2. Tint Mask, 3. Specular Highlight) */
+            background: var(--glass-tint);
+            backdrop-filter: blur(24px) saturate(190%);
+            -webkit-backdrop-filter: blur(24px) saturate(190%);
+            border: 1px solid var(--glass-border);
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 var(--glass-highlight),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.4);
+
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            cursor: pointer;
+        }
+
+        /* Hover Scale & Soft Ambient Glow */
+        .bento-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: rgba(255, 255, 255, 0.35);
+            box-shadow:
+                0 25px 50px rgba(0, 0, 0, 0.5),
+                0 0 30px rgba(212, 248, 89, 0.15),
+                inset 0 1px 0 rgba(255, 255, 255, 0.6);
+        }
+
+        /* Glass Reflection Shine Overlay */
+        .bento-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -150%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                rgba(255, 255, 255, 0.15),
+                transparent
+            );
+            transform: skewX(-25deg);
+            transition: left 0.75s ease;
+            pointer-events: none;
+        }
+
+        .bento-card:hover::before {
+            left: 150%;
+        }
+
+        /* Grid Spans for Proportional Contrast */
+        .card-large {
+            grid-column: span 2;
+            grid-row: span 2;
+            min-height: 400px;
+        }
+
+        .card-wide {
+            grid-column: span 2;
+            grid-row: span 1;
+        }
+
+        .card-tall {
+            grid-column: span 1;
+            grid-row: span 2;
+        }
+
+        .card-small {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+
+        /* Card Content Styling */
+        .card-badge {
+            align-self: flex-start;
+            padding: 6px 14px;
+            border-radius: 20dp;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-lime);
+            margin-bottom: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .card-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .card-large .card-title {
+            font-size: 2.4rem;
+        }
+
+        .card-desc {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* --- Nested .menu-item Hover Highlight Requirement --- */
+        .menu-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .menu-item {
+            padding: 12px 18px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            transition: all 0.3s ease;
+        }
+
+        .menu-item:hover {
+            background: rgba(212, 248, 89, 0.15);
+            border-color: var(--accent-lime);
+            color: var(--accent-lime);
+            transform: translateX(6px);
+            box-shadow: 0 4px 15px rgba(212, 248, 89, 0.2);
+        }
+
+        /* Interactive Widgets inside Cards */
+        .countdown-timer {
+            display: flex;
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .time-box {
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 12px 16px;
+            text-align: center;
+            min-width: 65px;
+        }
+
+        .time-val {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--accent-lime);
+        }
+
+        .time-lbl {
+            font-size: 0.65rem;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+        }
+
+        /* Icon Glow Graphics */
+        .hero-graphic {
+            width: 80px;
+            height: 80px;
+            border-radius: 24px;
+            background: linear-gradient(135deg, #FF5E3A 0%, #FF2A68 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            box-shadow: 0 15px 30px rgba(255, 42, 104, 0.4);
+            margin-bottom: 20px;
+        }
+
+        .graphic-blue {
+            background: linear-gradient(135deg, #00C6FF 0%, #0072FF 100%);
+            box-shadow: 0 15px 30px rgba(0, 114, 255, 0.4);
+        }
+
+        .graphic-lime {
+            background: linear-gradient(135deg, #D4F859 0%, #8BC34A 100%);
+            color: #000;
+            box-shadow: 0 15px 30px rgba(212, 248, 89, 0.4);
+        }
+
+        /* Responsive Layout Breaks */
+        @media (max-width: 992px) {
+            .bento-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .card-large {
+                grid-column: span 2;
+                grid-row: span 2;
+            }
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 12px 60px 12px;
+            }
+            h1 {
+                font-size: 2.4rem;
+            }
+            .bento-container {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+            .card-large, .card-wide, .card-tall, .card-small {
+                grid-column: span 1;
+                grid-row: span 1;
+                min-height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Ambient Mesh Gradient -->
+    <div class="ambient-mesh">
+        <div class="glow-blob glow-blob-1"></div>
+        <div class="glow-blob glow-blob-2"></div>
+        <div class="glow-blob glow-blob-3"></div>
+    </div>
+
+    <!-- Header Section -->
+    <header>
+        <div class="apple-logo"></div>
+        <div class="header-tag">WWDC25 · JUNE 9-13, 2025</div>
+        <h1>Smarter. Faster. Infinite.</h1>
+        <p class="subtitle">Apple 全球开发者大会 2025 · Bento Grid 液态玻璃交互展示</p>
+    </header>
+
+    <!-- Bento Grid Container -->
+    <div class="bento-container">
+
+        <!-- 1. Hero Card (Large 2x2): Apple Intelligence 2.0 -->
+        <div class="bento-card card-large">
+            <div>
+                <div class="hero-graphic">🧠</div>
+                <div class="card-badge">Keynote Headline</div>
+                <h2 class="card-title">Apple Intelligence 2.0</h2>
+                <p class="card-desc">全新的端侧大模型架构，深度与 iOS 19 和 macOS 16 整合。实现跨应用推理、即时上下文理解与多模态智能体。”</p>
+            </div>
+
+            <div class="menu-list">
+                <div class="menu-item">
+                    <span>端侧神经网络引擎 (NNE) 升级</span>
+                    <span>→</span>
+                </div>
+                <div class="menu-item">
+                    <span>Siri 2.0 具备全语境推断能力</span>
+                    <span>→</span>
+                </div>
+                <div class="menu-item">
+                    <span>开发者 AppFunctions API 开放</span>
+                    <span>→</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Countdown Widget (Wide 2x1) -->
+        <div class="bento-card card-wide">
+            <div>
+                <div class="card-badge">LIVE COUNTDOWN</div>
+                <h2 class="card-title">大会倒计时</h2>
+                <p class="card-desc">加利福尼亚州库比蒂诺 Apple Park 主会场直播</p>
+            </div>
+            <div class="countdown-timer">
+                <div class="time-box"><div class="time-val" id="days">228</div><div class="time-lbl">Days</div></div>
+                <div class="time-box"><div class="time-val" id="hours">14</div><div class="time-lbl">Hours</div></div>
+                <div class="time-box"><div class="time-val" id="mins">35</div><div class="time-lbl">Mins</div></div>
+                <div class="time-box"><div class="time-val" id="secs">12</div><div class="time-lbl">Secs</div></div>
+            </div>
+        </div>
+
+        <!-- 3. iOS 19 Spotlight (Small 1x1) -->
+        <div class="bento-card card-small">
+            <div>
+                <div class="card-badge">OS FEATURE</div>
+                <h3 class="card-title">iOS 19</h3>
+                <p class="card-desc">液态玻璃（Liquid UI）全新设计语言与自适应桌面。</p>
+            </div>
+            <div class="menu-list">
+                <div class="menu-item">
+                    <span>查看预览图</span>
+                    <span>✨</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. visionOS 3.0 (Small 1x1) -->
+        <div class="bento-card card-small">
+            <div>
+                <div class="card-badge">SPATIAL COMPUTING</div>
+                <h3 class="card-title">visionOS 3</h3>
+                <p class="card-desc">多任务空间窗口与真实世界光影融合。”</p>
+            </div>
+            <div class="menu-list">
+                <div class="menu-item">
+                    <span>空间交互 SDK</span>
+                    <span>👁️</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5. Developer Sessions (Tall 1x2) -->
+        <div class="bento-card card-tall">
+            <div>
+                <div class="hero-graphic graphic-lime">⚡</div>
+                <div class="card-badge">DEVELOPER SESSIONS</div>
+                <h2 class="card-title">开发者讲座</h2>
+                <p class="card-desc">超 100 场在线专题研讨与 Apple 工程师一对一代码答疑。</p>
+            </div>
+
+            <div class="menu-list">
+                <div class="menu-item">
+                    <span>SwiftUI 6 新特性</span>
+                    <span>↗</span>
+                </div>
+                <div class="menu-item">
+                    <span>Metal 4 硬件加速</span>
+                    <span>↗</span>
+                </div>
+                <div class="menu-item">
+                    <span>Core ML 智能优化</span>
+                    <span>↗</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. Swift Student Challenge (Wide 2x1) -->
+        <div class="bento-card card-wide">
+            <div>
+                <div class="hero-graphic graphic-blue" style="width: 50px; height: 50px; font-size: 1.5rem; margin-bottom: 10px;">🎓</div>
+                <div class="card-badge">STUDENT CHALLENGE</div>
+                <h2 class="card-title">Swift 学生挑战赛 2025</h2>
+                <p class="card-desc">全球杰出青年开发者齐聚 Apple Park，展现创意与编码实力。</p>
+            </div>
+            <div class="menu-list">
+                <div class="menu-item">
+                    <span>提交作品指南 & 获奖名册</span>
+                    <span>🚀</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. One More Thing (Small 1x1) -->
+        <div class="bento-card card-small">
+            <div>
+                <div class="card-badge">ONE MORE THING</div>
+                <h3 class="card-title">M5 Chip</h3>
+                <p class="card-desc">突破性的神经引擎算力巅峰。</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Live Countdown Script -->
+    <script>
+        // Target Date: June 9, 2025
+        const targetDate = new Date('June 9, 2025 10:00:00 GMT-0700').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            if (difference > 0) {
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const mins = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const secs = Math.floor((difference % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = days;
+                document.getElementById('hours').innerText = hours < 10 ? '0' + hours : hours;
+                document.getElementById('mins').innerText = mins < 10 ? '0' + mins : mins;
+                document.getElementById('secs').innerText = secs < 10 ? '0' + secs : secs;
+            }
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
+</body>
+</html>

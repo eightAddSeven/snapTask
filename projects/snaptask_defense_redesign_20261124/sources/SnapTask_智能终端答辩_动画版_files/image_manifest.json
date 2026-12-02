@@ -1,0 +1,169 @@
+[
+  {
+    "index": 1,
+    "filename": "image1.png",
+    "original_filename": "image1.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image1.png",
+    "content_type": "image/png",
+    "display_left_emu": 8096250,
+    "display_top_emu": 914400,
+    "display_width_emu": 2781300,
+    "display_height_emu": 2781300,
+    "display_width_in": 3.0417,
+    "display_height_in": 3.0417,
+    "display_ratio": 1.0,
+    "pixel_width": 192,
+    "pixel_height": 192,
+    "pixel_ratio": 1.0,
+    "occurrences": [
+      {
+        "slide_index": 1,
+        "shape_name": "图片 4",
+        "display_left_emu": 8096250,
+        "display_top_emu": 914400,
+        "display_width_emu": 2781300,
+        "display_height_emu": 2781300,
+        "display_width_in": 3.0417,
+        "display_height_in": 3.0417,
+        "display_ratio": 1.0
+      },
+      {
+        "slide_index": 13,
+        "shape_name": "图片 17",
+        "display_left_emu": 895350,
+        "display_top_emu": 1123950,
+        "display_width_emu": 2000250,
+        "display_height_emu": 2000250,
+        "display_width_in": 2.1875,
+        "display_height_in": 2.1875,
+        "display_ratio": 1.0
+      }
+    ],
+    "usage_count": 2,
+    "display_ratio_variants": [
+      1.0
+    ]
+  },
+  {
+    "index": 2,
+    "filename": "image2.png",
+    "original_filename": "image2.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image2.png",
+    "content_type": "image/png",
+    "display_left_emu": 5600700,
+    "display_top_emu": 1695450,
+    "display_width_emu": 2238375,
+    "display_height_emu": 4476750,
+    "display_width_in": 2.4479,
+    "display_height_in": 4.8958,
+    "display_ratio": 0.5,
+    "pixel_width": 887,
+    "pixel_height": 1774,
+    "pixel_ratio": 0.5,
+    "occurrences": [
+      {
+        "slide_index": 5,
+        "shape_name": "图片 14",
+        "display_left_emu": 5600700,
+        "display_top_emu": 1695450,
+        "display_width_emu": 2238375,
+        "display_height_emu": 4476750,
+        "display_width_in": 2.4479,
+        "display_height_in": 4.8958,
+        "display_ratio": 0.5
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.5
+    ]
+  },
+  {
+    "index": 3,
+    "filename": "image3.png",
+    "original_filename": "image3.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image3.png",
+    "content_type": "image/png",
+    "display_left_emu": 8558470,
+    "display_top_emu": 1695450,
+    "display_width_emu": 2056885,
+    "display_height_emu": 4476750,
+    "display_width_in": 2.2494,
+    "display_height_in": 4.8958,
+    "display_ratio": 0.459459,
+    "pixel_width": 850,
+    "pixel_height": 1850,
+    "pixel_ratio": 0.459459,
+    "occurrences": [
+      {
+        "slide_index": 5,
+        "shape_name": "图片 15",
+        "display_left_emu": 8558470,
+        "display_top_emu": 1695450,
+        "display_width_emu": 2056885,
+        "display_height_emu": 4476750,
+        "display_width_in": 2.2494,
+        "display_height_in": 4.8958,
+        "display_ratio": 0.459459
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.459459
+    ]
+  },
+  {
+    "index": 4,
+    "filename": "image4.png",
+    "original_filename": "image4.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image4.png",
+    "content_type": "image/png",
+    "display_left_emu": 934200,
+    "display_top_emu": 1600200,
+    "display_width_emu": 2265450,
+    "display_height_emu": 4953000,
+    "display_width_in": 2.4775,
+    "display_height_in": 5.4167,
+    "display_ratio": 0.457389,
+    "pixel_width": 848,
+    "pixel_height": 1854,
+    "pixel_ratio": 0.457389,
+    "occurrences": [
+      {
+        "slide_index": 10,
+        "shape_name": "图片 4",
+        "display_left_emu": 934200,
+        "display_top_emu": 1600200,
+        "display_width_emu": 2265450,
+        "display_height_emu": 4953000,
+        "display_width_in": 2.4775,
+        "display_height_in": 5.4167,
+        "display_ratio": 0.457389
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.457389
+    ]
+  }
+]

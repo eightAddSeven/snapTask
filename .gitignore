@@ -1,0 +1,41 @@
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.apk
+*.aab
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firebase Android project configuration
+app/google-services.json
+
+# Node.js dependencies and local service configuration
+**/node_modules/
+worker/.dev.vars
+worker/.dev.vars.*
+worker/.env
+worker/.env.*
+functions/.env
+functions/.env.*
+
+# Signing credentials and private keys
+*.jks
+*.keystore
+key.properties
+*.pem
+*.p12
+
+# Local Codex working files
+.codex-build/
+.codex-finalizer/
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,328 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_redesign_20261124\\exports\\snaptask_defense_redesign_20261124_181823.pptx",
+    "bytes": 1896483
+  },
+  "source": {
+    "svg_slide_count": 14,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "3771e1f67f7a83798bef79a1b5630f30a24d2c3685a65ab4b3495ace6b343e18",
+      "file_count": 14,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "7dfcaa657718892cca692b69a079d333eb3f7a9297f8ee391a29f9f05f76f556"
+        },
+        {
+          "file": "02_agenda.svg",
+          "sha256": "94eab1367eb1b9baaec2c13f621b408b5e943bc49fb80f0ad2bc63ed9576c004"
+        },
+        {
+          "file": "03_need.svg",
+          "sha256": "594be31fa301fb583e447b9580b03d05e2a6ac265e4d56e1c40da030fd78f751"
+        },
+        {
+          "file": "04_users.svg",
+          "sha256": "bea9462cce41c292caf719b3a4af4179b88068a84c05df9251baa42598d6f1a1"
+        },
+        {
+          "file": "05_solution.svg",
+          "sha256": "368503238e82cec7c48621ccc091f17295236d2886b60a403baa892f4153b47c"
+        },
+        {
+          "file": "06_ai_case.svg",
+          "sha256": "db33a1fe19c5de630bf8e4ddec0313f6d4e46e36b6d058a65ae4b290f0c83049"
+        },
+        {
+          "file": "07_ai_fields.svg",
+          "sha256": "18b368440801e84577426a9abcedb4071d34a3e7554cce9fd2fa4d80d90d4ce9"
+        },
+        {
+          "file": "08_schedule.svg",
+          "sha256": "77a0ab41c3e2e540b7a771cc5b8013d52b97f38c274ce2cb097e6489044e9c1a"
+        },
+        {
+          "file": "09_scenarios.svg",
+          "sha256": "ec04d627fa09bbab6c1c0a52081e189f1bc6c5cf261ce19b0bf90176ac45af8e"
+        },
+        {
+          "file": "10_star_map.svg",
+          "sha256": "664a1475f9f225398cabcbcc7e5fe2eebba7659ed046ec8cf0706d85870b1401"
+        },
+        {
+          "file": "11_competition.svg",
+          "sha256": "bd68ad7affa0908593f81e07d8d7815909aaf05bdeee38ddaf1c2bddde22088e"
+        },
+        {
+          "file": "12_technology.svg",
+          "sha256": "cf2e60aa75f113f0ba1e858623e21ea7f5872a5f74190d9b22c81157a67d419a"
+        },
+        {
+          "file": "13_innovation.svg",
+          "sha256": "0360ec6e44d3bbc73eb3e104619366089456c2b7cb9c124a0fe395c9053acb61"
+        },
+        {
+          "file": "14_closing.svg",
+          "sha256": "c41432674352397f6bfd51e036bd80ce42c52ec4831227bd77c8c121d9207066"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 14,
+    "notes": 14,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "passed",
+    "quality_warnings": "warning",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_redesign_20261124\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "passed",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "3771e1f67f7a83798bef79a1b5630f30a24d2c3685a65ab4b3495ace6b343e18",
+      "file_count": 14,
+      "files": [
+        {
+          "file": "01_cover.svg",
+          "sha256": "7dfcaa657718892cca692b69a079d333eb3f7a9297f8ee391a29f9f05f76f556"
+        },
+        {
+          "file": "02_agenda.svg",
+          "sha256": "94eab1367eb1b9baaec2c13f621b408b5e943bc49fb80f0ad2bc63ed9576c004"
+        },
+        {
+          "file": "03_need.svg",
+          "sha256": "594be31fa301fb583e447b9580b03d05e2a6ac265e4d56e1c40da030fd78f751"
+        },
+        {
+          "file": "04_users.svg",
+          "sha256": "bea9462cce41c292caf719b3a4af4179b88068a84c05df9251baa42598d6f1a1"
+        },
+        {
+          "file": "05_solution.svg",
+          "sha256": "368503238e82cec7c48621ccc091f17295236d2886b60a403baa892f4153b47c"
+        },
+        {
+          "file": "06_ai_case.svg",
+          "sha256": "db33a1fe19c5de630bf8e4ddec0313f6d4e46e36b6d058a65ae4b290f0c83049"
+        },
+        {
+          "file": "07_ai_fields.svg",
+          "sha256": "18b368440801e84577426a9abcedb4071d34a3e7554cce9fd2fa4d80d90d4ce9"
+        },
+        {
+          "file": "08_schedule.svg",
+          "sha256": "77a0ab41c3e2e540b7a771cc5b8013d52b97f38c274ce2cb097e6489044e9c1a"
+        },
+        {
+          "file": "09_scenarios.svg",
+          "sha256": "ec04d627fa09bbab6c1c0a52081e189f1bc6c5cf261ce19b0bf90176ac45af8e"
+        },
+        {
+          "file": "10_star_map.svg",
+          "sha256": "664a1475f9f225398cabcbcc7e5fe2eebba7659ed046ec8cf0706d85870b1401"
+        },
+        {
+          "file": "11_competition.svg",
+          "sha256": "bd68ad7affa0908593f81e07d8d7815909aaf05bdeee38ddaf1c2bddde22088e"
+        },
+        {
+          "file": "12_technology.svg",
+          "sha256": "cf2e60aa75f113f0ba1e858623e21ea7f5872a5f74190d9b22c81157a67d419a"
+        },
+        {
+          "file": "13_innovation.svg",
+          "sha256": "0360ec6e44d3bbc73eb3e104619366089456c2b7cb9c124a0fe395c9053acb61"
+        },
+        {
+          "file": "14_closing.svg",
+          "sha256": "c41432674352397f6bfd51e036bd80ce42c52ec4831227bd77c8c121d9207066"
+        }
+      ]
+    },
+    "summary": {
+      "total": 14,
+      "passed": 2,
+      "warnings": 12,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 20,
+        "issues": [
+          {
+            "file": "02_agenda.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (8 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): circle[10]:fill '#202322' -> None; circle[12]:fill '#202322' -> None; agenda-footer:fill None -> '#6D736F' (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "03_need.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): text[5]:fill '#202322' -> None; rect[15]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "04_users.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): text[5]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "05_solution.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): text[9]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "05_solution.svg",
+            "message": "Image ../images/image2.png is 887x1774 and renders at 0.17x scale in a 150x310 meet frame; the source is 1.3 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+          },
+          {
+            "file": "05_solution.svg",
+            "message": "Image ../images/image3.png is 850x1850 and renders at 0.17x scale in a 143x310 meet frame; the source is 1.3 MiB — file-size advisory only, not an aspect-ratio warning; consider a smaller source asset, or export with svg_to_pptx.py --image-sizing display to downsize at export time"
+          },
+          {
+            "file": "06_ai_case.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[50]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "07_ai_fields.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[30]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "07_ai_fields.svg",
+            "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"evidence-notice\"> x=442.0, y=274.0..342.0, 3 lines; <g id=\"field-list-right\"> x=906.0, y=514.0..548.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "08_schedule.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (2 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[27]:fill '#202322' -> None; rect[35]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "09_scenarios.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): circle[17]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "11_competition.svg",
+            "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table fallback text is missing from metadata columns/rows and will disappear with --native-charts-and-tables: '知识库与数据库', '面向课程、实验', '与材料提交' (blocks --native-charts-and-tables export)"
+          },
+          {
+            "file": "11_competition.svg",
+            "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table whole row 3 fill #F5F4F1 is not projected to cell fill (blocks --native-charts-and-tables export)"
+          },
+          {
+            "file": "11_competition.svg",
+            "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table whole row 5 fill #F5F4F1 is not projected to cell fill (blocks --native-charts-and-tables export)"
+          },
+          {
+            "file": "11_competition.svg",
+            "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table first-column text style not projected from fallback: bold, color #000000 (blocks --native-charts-and-tables export)"
+          },
+          {
+            "file": "11_competition.svg",
+            "message": "data-pptx-replace-with marker competitor-feature-matrix: Native PPTX table body text color #000000 is not projected to cell color, defaults.run.color, or style.body_text (blocks --native-charts-and-tables export)"
+          },
+          {
+            "file": "12_technology.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): rect[26]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "12_technology.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"engineering-principles\"> x=916.0, y=382.0..414.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          },
+          {
+            "file": "13_innovation.svg",
+            "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (1 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): circle[23]:fill '#202322' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+          },
+          {
+            "file": "14_closing.svg",
+            "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"closing-message\"> x=390.0, y=252.0..324.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+          }
+        ]
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Microsoft YaHei, Arial",
+        "SimHei, Arial"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 0,
+      "local": 13,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": "D:\\A-androidkaifa\\application\\projects\\snaptask_defense_redesign_20261124\\backup\\20261124_181823\\svg_output",
+  "conversion_trace_path": null
+}

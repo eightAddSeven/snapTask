@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322">
+    <text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#9A9E9B">需求洞察</text><text x="390" y="36" fill="#9A9E9B">核心体验</text><text x="530" y="36" font-weight="bold">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" fill="#9A9E9B">技术实现</text><rect x="528" y="42" width="68" height="4" fill="#C9DE7A"/>
+  </g>
+  <g id="title" data-pptx-bounds="64 66 1152 80" font-family="SimHei, Arial" fill="#202322"><text x="64" y="112" font-size="44" font-weight="bold">每次完成任务，都在个人星图中留下痕迹</text></g>
+  <g id="star-map-screen" data-pptx-bounds="64 150 320 500">
+    <rect x="64" y="150" width="320" height="500" fill="#202322"/>
+    <image href="../images/image4.png" x="110" y="160" width="228" height="480" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+  <g id="star-map-mechanism" data-pptx-bounds="444 154 772 480" fill="#202322">
+    <text x="444" y="192" font-size="18" font-weight="bold" fill="#6D736F">LONG-TERM MOTIVATION</text>
+    <text x="444" y="244" font-size="32" font-weight="bold" font-family="SimHei, Arial">完成不是一个数字，而是一段可探索的成长记录</text>
+    <line x1="444" y1="276" x2="1216" y2="276" stroke="#C9CCC8" stroke-width="2"/>
+    <use data-icon="tabler-outline/paw" x="444" y="304" width="42" height="42" fill="#202322" stroke-width="2"/><text x="514" y="332" font-size="22" font-weight="bold">任务类型</text><text x="680" y="332" font-size="20" fill="#6D736F">对应不同的小狗伙伴</text>
+    <use data-icon="tabler-outline/star" x="444" y="378" width="42" height="42" fill="#C9DE7A" stroke-width="2"/><text x="514" y="406" font-size="22" font-weight="bold">任务难度</text><text x="680" y="406" font-size="20" fill="#6D736F">难度越高，星光越醒目</text>
+    <use data-icon="tabler-outline/trophy" x="444" y="452" width="42" height="42" fill="#B8AFD9" stroke-width="2"/><text x="514" y="480" font-size="22" font-weight="bold">完成数量</text><text x="680" y="480" font-size="20" fill="#6D736F">匹配星座点位时形成真实星座</text>
+    <use data-icon="tabler-outline/circle-check" x="444" y="526" width="42" height="42" fill="#202322" stroke-width="2"/><text x="514" y="554" font-size="22" font-weight="bold">探索反馈</text><text x="680" y="554" font-size="20" fill="#6D736F">点击小狗回看任务与完成时间</text>
+    <rect x="444" y="592" width="772" height="42" fill="#C9DE7A"/>
+    <text x="470" y="620" font-size="18" font-weight="bold">设计目标：让完成高难度任务产生“被记录、被看见”的成就感</text>
+  </g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 670 36 18"><text x="1216" y="684" text-anchor="end" font-size="14" fill="#6D736F">10</text></g>
+</svg>

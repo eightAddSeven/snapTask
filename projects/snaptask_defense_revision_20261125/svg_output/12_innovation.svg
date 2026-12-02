@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322">
+    <text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#9A9E9B">需求洞察</text><text x="390" y="36" fill="#9A9E9B">核心体验</text><text x="530" y="36" fill="#9A9E9B">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" fill="#9A9E9B">技术实现</text><text x="950" y="36" font-weight="bold">总结</text><rect x="948" y="42" width="36" height="4" fill="#C9DE7A"/>
+  </g>
+  <g id="title" data-pptx-bounds="64 66 1152 91" fill="#202322">
+    <text x="64" y="112" font-family="SimHei, Arial" font-size="44" font-weight="bold">SnapTask 的五个核心功能</text>
+    <text x="64" y="149" font-size="22" fill="#6D736F">从导入通知到回看完成记录</text>
+  </g>
+  <g id="feature-steps" data-pptx-bounds="64 189 1152 402" fill="#202322">
+    <rect x="64" y="425" width="220" height="165" fill="#E9E9E6"/>
+    <rect x="297" y="367" width="220" height="223" fill="#B8AFD9"/>
+    <rect x="530" y="309" width="220" height="281" fill="#202322"/>
+    <rect x="763" y="251" width="220" height="339" fill="#C9DE7A"/>
+    <rect x="996" y="193" width="220" height="397" fill="#202322"/>
+    <line x1="64" y1="590" x2="1216" y2="590" stroke="#202322" stroke-width="2"/>
+    <g font-family="Arial" font-size="34" font-weight="bold">
+      <text x="84" y="469">01</text><text x="317" y="411">02</text><text x="550" y="353" fill="#C9DE7A">03</text><text x="783" y="295">04</text><text x="1016" y="237" fill="#C9DE7A">05</text>
+    </g>
+    <g font-family="SimHei, Arial" font-size="30" font-weight="bold">
+      <text x="84" y="508">截图识别</text><text x="317" y="450">AI 总结任务</text><text x="550" y="392" fill="#FFFFFF">自动排序</text><text x="783" y="334">删除原截图</text><text x="1016" y="276" fill="#FFFFFF">完成星图</text>
+    </g>
+    <g font-size="20">
+      <text x="84" y="540">读取群聊、邮件等<tspan x="84" dy="28">截图中的通知</tspan></text>
+      <text x="317" y="482">拆分多个待办，<tspan x="317" dy="28">提取时间与提交要求</tspan></text>
+      <text x="550" y="424" fill="#E9E9E6">综合优先级、<tspan x="550" dy="28">截止时间和预计耗时</tspan></text>
+      <text x="783" y="366">保存后可选删除，<tspan x="783" dy="28">节省相册存储空间</tspan></text>
+      <text x="1016" y="308" fill="#E9E9E6">点亮星图，<tspan x="1016" dy="28">回看已完成的任务</tspan></text>
+    </g>
+  </g>
+  <g id="schedule-note" data-pptx-bounds="64 613 1152 43">
+    <rect x="64" y="613" width="1152" height="43" fill="#E9E9E6"/>
+    <text x="86" y="641" font-size="20" fill="#202322"><tspan font-weight="bold">排程规则</tspan>　用户设定的优先级优先。固定时段保留，任务新增或延期后自动重排。</text>
+  </g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 670 36 18"><text x="1216" y="684" text-anchor="end" font-family="Arial" font-size="14" fill="#6D736F">12</text></g>
+</svg>

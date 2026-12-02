@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "defaults": {
+    "transition": { "effect": "fade", "duration": 0.4 },
+    "animation": { "effect": "none", "duration": 0.4, "trigger": "after-previous" }
+  },
+  "slides": {
+    "06_ai_case": {
+      "groups": {
+        "anim-card-1": { "effect": "entrance_fly", "effect_options": { "direction": "left" }, "order": 1, "duration": 0.35, "delay": 0.08, "trigger": "after-previous" },
+        "anim-card-2": { "effect": "entrance_fly", "effect_options": { "direction": "left" }, "order": 2, "duration": 0.35, "delay": 0.08, "trigger": "after-previous" },
+        "anim-card-3": { "effect": "entrance_fly", "effect_options": { "direction": "left" }, "order": 3, "duration": 0.35, "delay": 0.08, "trigger": "after-previous" },
+        "anim-card-4": { "effect": "entrance_fly", "effect_options": { "direction": "left" }, "order": 4, "duration": 0.35, "delay": 0.08, "trigger": "after-previous" },
+        "anim-card-5": { "effect": "entrance_fly", "effect_options": { "direction": "left" }, "order": 5, "duration": 0.35, "delay": 0.08, "trigger": "after-previous" },
+        "anim-card-6": { "effect": "entrance_fly", "effect_options": { "direction": "left" }, "order": 6, "duration": 0.35, "delay": 0.08, "trigger": "after-previous" },
+        "anim-card-7": { "effect": "entrance_fly", "effect_options": { "direction": "left" }, "order": 7, "duration": 0.35, "delay": 0.08, "trigger": "after-previous" },
+        "anim-explanation": { "effect": "entrance_fly", "effect_options": { "direction": "left" }, "order": 8, "duration": 0.45, "delay": 0.12, "trigger": "after-previous" }
+      }
+    }
+  }
+}

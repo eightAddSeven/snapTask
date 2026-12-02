@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_background">#FAFAF8</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_surface">#EEEFEF</color>
+    <color name="card_surface_light">#F0F1F1</color>
+    <color name="card_dark">#212121</color>
+    <color name="card_lime">#CBE076</color>
+    <color name="card_purple">#B7B5D6</color>
+    <color name="accent_dark">#1A1A1A</color>
+    <color name="accent_lime">#D4F859</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_dark">#1A1A1A</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_secondary">#757575</color>
+    <color name="timeline_line">#D7DADE</color>
+    <color name="filter_active_morandi">#B8C4A6</color>
+    <color name="text_danger_muted">#9A6464</color>
+
+    <!-- Task editor: quiet Morandi sage surfaces, separate from bright AI-state accents. -->
+    <color name="edit_dialog_surface">#F6F5F1</color>
+    <color name="edit_field_surface">#E9ECE7</color>
+    <color name="edit_field_outline">#D5DBD1</color>
+    <color name="edit_selected_sage">#B1BEA5</color>
+    <color name="edit_primary_sage">#7F927C</color>
+
+    <!-- Home: restrained, low-saturation task surfaces. -->
+    <color name="home_card_ink">#292B2A</color>
+    <color name="home_card_lime">#C9D99A</color>
+    <color name="home_card_lavender">#B8B4D4</color>
+    <color name="home_card_sage">#9FB2A0</color>
+    <color name="home_card_blue">#A5B7C3</color>
+    <color name="home_card_rose">#C5A8AA</color>
+    <color name="home_card_clay">#B8A69D</color>
+    <color name="home_card_slate">#8296A0</color>
+
+    <!-- AI state: brighter optical accents are intentionally isolated here. -->
+    <color name="ai_glass_lime">#D8F36A</color>
+    <color name="ai_glass_surface">#EDF2F1F6</color>
+    <color name="ai_glass_outline">#D9FFFFFF</color>
+
+    <!-- 8 Popular Morandi Color Palette -->
+    <color name="morandi_sage">#839B82</color>
+    <color name="morandi_dusty_blue">#708A9E</color>
+    <color name="morandi_lavender">#93829C</color>
+    <color name="morandi_rose">#B58282</color>
+    <color name="morandi_clay">#A88B7D</color>
+    <color name="morandi_olive">#8B9467</color>
+    <color name="morandi_slate">#607B8B</color>
+    <color name="morandi_charcoal">#3D405B</color>
+</resources>

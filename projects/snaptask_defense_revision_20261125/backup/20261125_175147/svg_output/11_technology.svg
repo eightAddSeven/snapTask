@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#F5F4F1"/>
+  <g id="nav" data-pptx-role="header" data-pptx-bounds="64 18 1152 26" font-size="15" fill="#202322"><text x="64" y="36" font-weight="bold">SNAPTASK</text><text x="250" y="36" fill="#9A9E9B">需求洞察</text><text x="390" y="36" fill="#9A9E9B">核心体验</text><text x="530" y="36" fill="#9A9E9B">场景设计</text><text x="670" y="36" fill="#9A9E9B">竞争优势</text><text x="810" y="36" font-weight="bold">技术实现</text><rect x="808" y="42" width="68" height="4" fill="#C9DE7A"/></g>
+  <g id="title" data-pptx-bounds="64 66 1152 80" font-family="SimHei, Arial" fill="#202322"><text x="64" y="112" font-size="44" font-weight="bold">复杂语义交给LLM，可靠执行留在本地</text></g>
+  <g id="architecture-layers" data-pptx-bounds="64 166 800 448" fill="#202322">
+    <rect x="64" y="166" width="800" height="96" fill="#C9DE7A"/><use data-icon="tabler-outline/device-mobile" x="90" y="190" width="46" height="46" fill="#202322" stroke-width="2"/><text x="160" y="205" font-size="22" font-weight="bold">交互层</text><text x="160" y="239" font-size="20">Android原生界面 · Java 11 · XML · Material组件</text>
+    <rect x="64" y="278" width="800" height="96" fill="#E9E9E6"/><use data-icon="tabler-outline/brain" x="90" y="302" width="46" height="46" fill="#202322" stroke-width="2"/><text x="160" y="317" font-size="22" font-weight="bold">智能处理层</text><text x="160" y="351" font-size="20">ML Kit中文OCR · 远程LLM · 结构化JSON结果</text>
+    <rect x="64" y="390" width="800" height="96" fill="#B8AFD9"/><use data-icon="tabler-outline/calendar" x="90" y="414" width="46" height="46" fill="#202322" stroke-width="2"/><text x="160" y="429" font-size="22" font-weight="bold">任务调度层</text><text x="160" y="463" font-size="20">优先级排序 · 固定时段避让 · 自动重排 · 到期提醒</text>
+    <rect x="64" y="502" width="800" height="96" fill="#202322"/><use data-icon="tabler-outline/database" x="90" y="526" width="46" height="46" fill="#C9DE7A" stroke-width="2"/><text x="160" y="541" font-size="22" font-weight="bold" fill="#FFFFFF">数据与云服务</text><text x="160" y="575" font-size="20" fill="#FFFFFF">SQLite本地数据库 · Firebase Auth · Firestore云同步</text>
+  </g>
+  <g id="engineering-principles" data-pptx-bounds="916 166 300 448" fill="#202322">
+    <text x="916" y="194" font-size="18" font-weight="bold" fill="#6D736F">ENGINEERING PRINCIPLES</text>
+    <line x1="916" y1="216" x2="1216" y2="216" stroke="#C9CCC8" stroke-width="2"/>
+    <use data-icon="tabler-outline/shield-lock" x="916" y="254" width="54" height="54" fill="#202322" stroke-width="2"/>
+    <text x="916" y="342" font-size="24" font-weight="bold">隐私</text>
+    <text x="916" y="382" font-size="20">API密钥只保存在</text><text x="916" y="414" font-size="20">Cloudflare Worker</text>
+    <line x1="916" y1="448" x2="1216" y2="448" stroke="#C9CCC8" stroke-width="2"/>
+    <use data-icon="tabler-outline/cloud" x="916" y="482" width="54" height="54" fill="#B8AFD9" stroke-width="2"/>
+    <text x="992" y="514" font-size="24" font-weight="bold">可靠性</text>
+    <text x="916" y="566" font-size="20">离线先保存</text><text x="916" y="598" font-size="20">联网后继续同步</text>
+  </g>
+  <g id="page-number" data-pptx-role="page-number" data-pptx-bounds="1180 666 36 20"><text x="1216" y="682" text-anchor="end" font-size="14" fill="#6D736F">11</text></g>
+</svg>
